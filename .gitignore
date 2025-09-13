@@ -1,5 +1,6 @@
-.vscode/
 __pycache__/
 **/__pycache__/
 *.pyc
 data/
+config.bat
+node_modules
